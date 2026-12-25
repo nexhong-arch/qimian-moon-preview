@@ -60,4 +60,4 @@
 
 ## 部署
 
-由 GitHub Pages 从 `main` 分支根目录部署，都是离线能打开的单个网页。三维库用的是 three.js（MIT，见 THREE-LICENSE.txt）。
+由 GitHub Pages 从 `main` 分支根目录部署，都是离线能打开的单个网页。三维库用的是 three.js（许可见 files/three-js-license.txt）。
