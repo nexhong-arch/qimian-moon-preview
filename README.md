@@ -7,7 +7,7 @@
 ![掬月](img/hero.jpg)
 
 - [整机仿真](https://nexhong-arch.github.io/qimian-moon-preview/moon.html)：剖开、拆开、看电怎么走，也能拔电源、盖被子试一试
-- [样机焊接图](https://nexhong-arch.github.io/qimian-moon-preview/solder.html)：洞洞板正反面、九步焊接、每步量什么
+- [样机焊接图](https://nexhong-arch.github.io/qimian-moon-preview/solder.html)：洞洞板正反面、主控 26 根线怎么焊、九步焊接、每步量什么
 - [样机三维走线](https://nexhong-arch.github.io/qimian-moon-preview/wiring.html)：点一根线，看两头焊哪、剪多长
 - [焊接图打印版 PDF](files/solder.pdf) · [样机接线表](files/wires.csv) · [样机模块清单](files/modules.csv) · [正式版物料清单](files/parts.csv)
 
@@ -46,7 +46,7 @@
 | 电容 | 22 µF 1 颗、10 µF 2 颗、220 µF 1 颗，10V 以上 | 4 | 稳住各板的电 |
 | 电阻 | 22k 2 颗、10k 2 颗、1k 1 颗 | 5 | 用在哪见步骤 |
 | 导线 | 硅胶线或铁氟龙线，粗细和长度见剪线表 |  |  |
-| 辅料 | 热缩管、高温胶带、2 毫米和 1 毫米泡棉胶、焊锡 |  |  |
+| 辅料 | 热缩管（1.5、2、3 毫米）、高温胶带、2 毫米和 1 毫米泡棉胶、焊锡 |  |  |
 | 充电头和线 | USB-C PD 45W，要有 15V 3A 这一档；C 对 C 线 | 1 套 | 供电 |
 
 第二批买：充电口
