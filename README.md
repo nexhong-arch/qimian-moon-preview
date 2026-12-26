@@ -9,6 +9,7 @@
 - [整机仿真](https://nexhong-arch.github.io/qimian-moon-preview/moon.html)：剖开、拆开、看电怎么走，也能拔电源、盖被子试一试
 - [样机焊接图](https://nexhong-arch.github.io/qimian-moon-preview/solder.html)：洞洞板正反面、主控 26 根线怎么焊、九步焊接、每步量什么
 - [样机三维走线](https://nexhong-arch.github.io/qimian-moon-preview/wiring.html)：点一根线，看两头焊哪、剪多长
+- [正式分电板](https://nexhong-arch.github.io/qimian-moon-preview/board.html)：板子正反面、怎么下单、第一次怎么通电、33 根线焊哪。画好了，还没打样
 - [焊接图打印版 PDF](files/solder.pdf) · [样机接线表](files/wires.csv) · [样机模块清单](files/modules.csv) · [正式版物料清单](files/parts.csv)
 
 > 现在全是电脑模拟，还没有打印、焊接和实测。页面里的人和睡眠数据是编的样例，不是真人记录。
